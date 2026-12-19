@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi all, I'm Piston789 ✌️
 
-<!--
-**Piston789/Piston789** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer who enjoys open source
 
-Here are some ideas to get you started:
+> Hey folks, I'm a software architect. Chasing good abstractions. Elixir tinkerer. Into gardening and writing. ☕ 🌱
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Python & PyTorch, C++ & Python, Python & pandas, Kotlin, Python & Django, Python & FastAPI, Elixir
+
+### Things I'm into
+
+- Python
+- self-hosting
+
+### Fun fact
+
+- ⚡ I debug better after coffee.
+
+### Off-screen
+
+- Loves open source and baking
+- Happiest with a coffee and a blank page
+
+### Who am I
+
+- ⚡ Loves language learning and thrifting
+- 📍 Based in Espoo, Finland
+- 🌱 Learning Swedish and Turkish
+
+_Feel free to reach out if something here resonates._
